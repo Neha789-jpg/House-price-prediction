@@ -92,7 +92,7 @@ Performance:
 - XGBoost
 - CatBoost
 - Matplotlib
-- Jupyter Notebook
+- VS Code
 
 ---
 
