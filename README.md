@@ -96,27 +96,6 @@ Performance:
 
 ---
 
-## Project Structure
-
-```text
-house-price-prediction/
-│
-├── notebooks/
-│   └── House_Price_Prediction.ipynb
-│
-├── models/
-│   ├── linear_regression.pkl
-│   ├── random_forest.pkl
-│   ├── catboost.pkl
-│   └── xgboost.pkl
-│
-├── requirements.txt
-├── README.md
-└── dataset.csv
-```
-
----
-
 
 ## Future Improvements
 
